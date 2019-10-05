@@ -14,6 +14,7 @@
 * Started studying various component required for LEDBAT.
 * Started preparing a Summary of working of the LEDBAT.
 ## Week 5 (September 29 - October 5, 2019)
+* Synchronised the remote github repository with the local repository.
 ## Week 6 (October 6 - October 12, 2019)
 ## Week 7 (October 13 - October 19, 2019)
 ## Week 8 (October 20 - October 26, 2019)
