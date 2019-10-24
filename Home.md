@@ -15,7 +15,7 @@
 * Started preparing a Summary of working of the LEDBAT.
 ## Week 5 (September 29 - October 5, 2019)
 * Synchronised the remote github repository with the local repository.
-*Discussed some doubts with the author of ns3/TcpLEDBAT.
+* Discussed some doubts with the author of ns3/TcpLEDBAT.
 ## Week 6 (October 6 - October 12, 2019)
 ## Week 7 (October 13 - October 19, 2019)
 * Proportional fairness,Jain's Index,Max-Min Fairness.
