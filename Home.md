@@ -17,12 +17,13 @@
 * Synchronised the remote github repository with the local repository.
 * Discussed some doubts with the author of ns3/TcpLEDBAT.
 ## Week 6 (October 6 - October 12, 2019)
+* Run Tcp-Varients-Comparision code and plotted the graph of the LEDBAT 
 ## Week 7 (October 13 - October 19, 2019)
 * Proportional fairness,Jain's Index,Max-Min Fairness.
 
 ## Week 8 (October 20 - October 26, 2019)
 * Started finding the Proportional fairness among the different flows in the ns3 dumbbell topology
-
+* Found the throughput between different flows in a dumbbell topology 
 ## Week 9 (October 27 - November 2, 2019)
 
 
