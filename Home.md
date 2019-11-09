@@ -25,8 +25,12 @@
 * Started finding the Proportional fairness among the different flows in the ns3 dumbbell topology
 * Found the throughput between different flows in a dumbbell topology 
 ## Week 9 (October 27 - November 2, 2019)
-
-
-
-    
-
+* Dumbbell topology code for 2 senders and 2 recivers was written.
+* Ran TcpLedbat and TcpNewReno and plotted the throughput.
+* Plotted graphs for all the combinations of TcpLedbat and TcpNewReno.
+## Week 10 (November 3 - November 9)
+* Plotted Congestion window ,Throughput, Queue Delay for the following 
+1. Two TcpLedbat flows at same time.
+2. Two TcpLedbat flows at different time.
+3.  1 -TcpLedbat flow and 1-TcpNewReno at same time.
+4.  1 -TcpLedbat flow and 1-TcpNewReno at  different  times.
